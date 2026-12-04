@@ -1,16 +1,12 @@
-## Hi there 👋
+Hi, I'm Kerim, a software engineer finishing a Master's in Computer Science at Georgia Tech, specializing in AI. I build software for problems I run into myself, then refine it so others can use it too.
 
-<!--
-**kerim-ca/kerim-ca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> [!Note]
+> **I'm open to work.**
+>
+> I'm looking for software engineering roles in the US or Canada, and I'm open to relocation or to other roles where my technical background is useful. I'm authorized to work in Canada and eligible for TN status in the US.
+>
+> If you're hiring, or know someone who is, please email [resume@kerim.ca](mailto:resume@kerim.ca) or message me on [LinkedIn](https://www.linkedin.com/in/kerim-kadioglu/).
+>
+> You can scroll down for my resume, or open it on its own page: Resume [[HTML](https://kerim.ca/resume/)] [[PDF](https://kerim.ca/resume.pdf)].
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm based in Canada and have also lived in Türkiye, the US and Japan. Outside of computing, I'm drawn to philosophy, economics and mathematics.
