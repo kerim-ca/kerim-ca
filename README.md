@@ -7,7 +7,7 @@ Hi, I'm Kerim, a software engineer finishing a Master's in Computer Science at G
 >
 > If you're hiring, or know someone who is, please email [resume@kerim.ca](mailto:resume@kerim.ca) or message me on [LinkedIn](https://www.linkedin.com/in/kerim-kadioglu/).
 >
-> You can scroll down for my resume, or open it on its own page: Resume [[HTML](https://kerim.ca/resume/)] [[PDF](https://kerim.ca/resume.pdf)].
+> You can scroll down for my resume, or open it on its own page: [Resume](resume.md) [[HTML](https://kerim.ca/resume/)] [[PDF](https://kerim.ca/resume.pdf)].
 
 I'm based in Canada and have also lived in Türkiye, the US and Japan. Outside of computing, I'm drawn to philosophy, economics and mathematics.
 
